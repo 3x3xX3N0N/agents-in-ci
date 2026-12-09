@@ -4,6 +4,9 @@ How to Put AI Coding Agents in Your CI (The Standard GitHub Workflow)
 DESCRIPTION:
 Coding agents can write code, open pull requests and review each other. The hard part is fitting them into a workflow you can trust. This video combines 11 tutorials (GitHub basics through Claude Code and GitHub Copilot) into one standard way to work.
 
+Repo with the full playbook, drop-in CI templates and an AGENTS.md (point your AI agent at it):
+https://github.com/3x3xX3N0N/agents-in-ci
+
 The rule: the agent is just another contributor. It works on a branch, opens a PR, and has to pass the same CI and review as everyone else.
 
 CHAPTERS

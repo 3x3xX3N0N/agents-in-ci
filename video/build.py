@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw, ImageFont
 from kokoro_onnx import Kokoro
 from script import SCENES
 
-K = "/mnt/nebula/excal/hf-up/kokoro/"
+K = os.environ.get("KOKORO_DIR", "kokoro") + "/"  # needs kokoro-v1.0.onnx + voices-v1.0.bin
 VOICE, SPEED = "am_michael", 0.95
 W, H = 1920, 1080
 BG, FG, ACC, DIM = (13, 17, 23), (230, 237, 243), (63, 185, 80), (139, 148, 158)

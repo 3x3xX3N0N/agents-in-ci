@@ -3,7 +3,7 @@
 A standard workflow for putting AI coding agents (Claude Code, GitHub Copilot) into your GitHub CI,
 plus the drop-in files to do it.
 
-Video: (YouTube link added after upload)
+Video: https://youtu.be/Mdi9fHGL5vQ
 AI agents: start with AGENTS.md.
 
 ## The rule

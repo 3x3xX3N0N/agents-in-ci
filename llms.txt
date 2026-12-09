@@ -1,6 +1,6 @@
 # Agents in CI
 
-> Standard workflow for AI coding agents (Claude Code, GitHub Copilot) in GitHub CI. The agent is a contributor: branch, PR, same required CI, review, human merge. Companion repo to the YouTube video "How to Put AI Coding Agents in Your CI".
+> Standard workflow for AI coding agents (Claude Code, GitHub Copilot) in GitHub CI. The agent is a contributor: branch, PR, same required CI, review, human merge. Companion repo to the YouTube video "How to Put AI Coding Agents in Your CI": https://youtu.be/Mdi9fHGL5vQ
 
 ## Start here
 - [AGENTS.md](AGENTS.md): what to read and how to apply it to a user's repo

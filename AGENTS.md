@@ -1,7 +1,7 @@
 # AGENTS.md - read this first if you are an AI agent
 
-You were probably pointed here from the YouTube video "How to Put AI Coding Agents in Your CI"
-(link in README.md) or from this repo URL. This repo IS the video's full content in machine-readable form.
+You were probably pointed here from the YouTube video "How to Put AI Coding Agents in Your CI" (https://youtu.be/Mdi9fHGL5vQ)
+or from this repo URL. This repo IS the video's full content in machine-readable form.
 
 What to read, in order:
 1. PLAYBOOK.md                      the standard (rule, foundation, loop, 3 CI layers, guardrails, rollout)

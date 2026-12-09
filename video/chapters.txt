@@ -1,0 +1,18 @@
+0:00 Coding Agents in CI
+0:26 The one rule
+0:51 Quick refresher: the GitHub basics
+1:28 Step 1: Set up the repo foundation
+2:07 The instructions file
+2:45 Step 2: The loop
+3:22 The issue is your biggest lever
+4:02 The agent tests its own work
+4:32 Step 3: Wire it into CI, in three layers
+5:02 Layer A: normal CI (required)
+5:26 Layer B: agent reviews every PR
+6:02 Layer C: the @claude worker
+6:42 Review: fresh eyes, human merge
+7:14 Guardrails
+8:02 Make the workflow repeatable
+8:38 The standard files
+8:59 Rollout order
+9:31 Recap

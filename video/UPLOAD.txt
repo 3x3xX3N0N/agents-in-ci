@@ -1,0 +1,53 @@
+TITLE:
+How to Put AI Coding Agents in Your CI (The Standard GitHub Workflow)
+
+DESCRIPTION:
+Coding agents can write code, open pull requests and review each other. The hard part is fitting them into a workflow you can trust. This video combines 11 tutorials (GitHub basics through Claude Code and GitHub Copilot) into one standard way to work.
+
+The rule: the agent is just another contributor. It works on a branch, opens a PR, and has to pass the same CI and review as everyone else.
+
+CHAPTERS
+0:00 Coding Agents in CI
+0:26 The one rule
+0:51 Quick refresher: the GitHub basics
+1:28 Step 1: Set up the repo foundation
+2:07 The instructions file
+2:45 Step 2: The loop
+3:22 The issue is your biggest lever
+4:02 The agent tests its own work
+4:32 Step 3: Wire it into CI, in three layers
+5:02 Layer A: normal CI (required)
+5:26 Layer B: agent reviews every PR
+6:02 Layer C: the @claude worker
+6:42 Review: fresh eyes, human merge
+7:14 Guardrails
+8:02 Make the workflow repeatable
+8:38 The standard files
+8:59 Rollout order
+9:31 Recap
+
+SOURCES (watch these for the full demos)
+How To Use GitHub For Beginners (In Just 10 Minutes) - Nathan Sebhastian: https://youtu.be/el3Fk4wb3dU
+How To Use GitHub For Beginners - corbin: https://youtu.be/a9u2yZvsqHA
+Git and Github Explained in 7 Minutes - Tech With Diego: https://youtu.be/y-an0v208A0
+Git Explained in 100 Seconds - Fireship: https://youtu.be/hwP7WQkmECE
+Claude Code Tutorial #9 - Claude Code with GitHub - Net Ninja: https://youtu.be/7pKN_pjPW04
+How to Set Up Claude Code GitHub Integration - This Week in AI: https://youtu.be/SJoLSsxJCoY
+Claude Code + GitHub WORKFLOW for Complex Apps - Greg Baugues: https://youtu.be/FjHtZnjNEBU
+Claude Code + GitHub: Step by Step for Complete Beginners - Ryan & Matt Data Science: https://youtu.be/nFMGnHdpoXY
+How the GitHub Copilot coding agent works - GitHub: https://youtu.be/1GVBRhDI5No
+Demo: end-to-end agentic development with GitHub Copilot - GitHub: https://youtu.be/onVn-lnHZ9s
+Agents, skills, and instructions in Copilot CLI - GitHub: https://youtu.be/-yKALFS5ewY
+
+Note: workflow YAML shown is a starting template. Check the current claude-code-action and Copilot docs for exact inputs.
+Narration: AI text-to-speech (Kokoro).
+
+TAGS:
+github, git, claude code, github copilot, ai coding agent, ci, github actions, pull request, devops, ai workflow
+
+SETTINGS:
+Visibility: Private (owner publishes)
+Altered/synthetic content: Yes (AI voice)
+Made for kids: No
+Category: Science & Technology
+Captions: upload captions.srt (English)
